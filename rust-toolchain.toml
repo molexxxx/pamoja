@@ -1,5 +1,5 @@
 # An exact release, so a new Rust's lints arrive as a pull request instead of turning main
 # red. .github/workflows/toolchain.yml moves it to each new stable release.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
