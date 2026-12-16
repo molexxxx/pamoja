@@ -193,7 +193,7 @@ verified = true
 vendor = "The Pi Hut"
 name = "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max (STEMMA QT)"
 url = "https://thepihut.com/products/adafruit-ina219-high-side-dc-current-sensor-breakout-26v-3-2a-max"
-price = "£9.00"
+price = "£9.40"
 checked = "2026-12-16"
 verified = true
 
@@ -1485,7 +1485,7 @@ verified = true
 vendor = "The Pi Hut"
 name = "STM32F411 BlackPill Development Board (DFRobot DFR0864)"
 url = "https://thepihut.com/products/stm32f411-blackpill-development-board"
-price = "£15.20"
+price = "£15.50"
 checked = "2026-12-16"
 verified = true
 
